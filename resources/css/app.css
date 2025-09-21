@@ -1,3 +1,51 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+/* Custom homepage styles */
+.hero {
+	background: linear-gradient(180deg, #0d6efd 0%, rgba(13,110,253,0.85) 60%);
+	background-size: cover;
+}
+
+.hero .lead {
+	color: rgba(255,255,255,0.95);
+}
+
+.card .display-6 {
+	font-size: 2.2rem;
+}
+
+.btn-primary {
+	background-color: #0d6efd;
+	border-color: #0d6efd;
+}
+
+.btn-outline-light {
+	color: #fff;
+	border-color: rgba(255,255,255,0.45);
+}
+
+.hero-icon {
+	width: 220px;
+	height: 220px;
+	background: rgba(255,255,255,0.08);
+	backdrop-filter: blur(4px);
+}
+
+.hero-icon .display-2 {
+	font-size: 4rem;
+	line-height: 1;
+}
+
+.btn-hero-outline {
+	background-color: rgba(255,255,255,0.12);
+	color: #fff;
+	border: 1px solid rgba(255,255,255,0.18);
+}
+
+.btn-hero-outline:hover {
+	background-color: rgba(255,255,255,0.20);
+	color: #fff;
+}

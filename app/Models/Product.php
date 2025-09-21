@@ -23,4 +23,12 @@ class Product extends Model
     {
         return $this->belongsTo(Subcategory::class);
     }
+
+    /**
+     * Use the slug for route model binding instead of the id.
+     */
+    public function getRouteKeyName()
+    {
+        return 'slug';
+    }
 }
